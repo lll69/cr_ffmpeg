@@ -16,6 +16,24 @@
       "message": "this one\u0027s suspicious.",
       "revId": "7d77870a28b59391c39489c20747eb24eeea9265",
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a53bd1ec_feb570f0",
+        "filename": "ffmpeg_generated.gni",
+        "patchSetId": 2
+      },
+      "lineNbr": 304,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2026-06-29T20:09:55Z",
+      "side": 1,
+      "message": "FFmpeg added parsing for AOM film grain sets (AFGS1) directly inside the ITU-T T.35 payload parser helper (`itut35.c`).\n\nChromium\u0027s FFmpeg build enables the  h264  decoder, which selects  `h264_sei` . \n\n`h2645_sei.c` calls  `ff_itut_t35_parse_buffer`  and  `ff_itut_t35_parse_payload_to_struct` \nunconditionally, that why we can\u0027t easily disable `CONFIG_ITUT_T35`\n\nHence the build enables `CONFIG_ITUT_T35`, bringing in  `libavcodec/aom_film_grain.c`",
+      "parentUuid": "300cdc8d_15ef70c6",
+      "revId": "7d77870a28b59391c39489c20747eb24eeea9265",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     }
   ]
 }
