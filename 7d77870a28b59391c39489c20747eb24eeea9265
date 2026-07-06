@@ -35,6 +35,24 @@
       "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "c748d04a_334b0723",
+        "filename": "chromium/patches/config_flag_changes.txt",
+        "patchSetId": 2
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 1390636
+      },
+      "writtenOn": "2026-07-06T21:30:20Z",
+      "side": 1,
+      "message": "This was pulled by ITU-T T.35 metadata HDR parsing that was recently added to hH.264 decoder.",
+      "parentUuid": "a6feee70_e5970044",
+      "revId": "7d77870a28b59391c39489c20747eb24eeea9265",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "300cdc8d_15ef70c6",
