@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "88c09c8a_b5c0c095",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4667546
+      },
+      "writtenOn": "2026-07-14T18:15:29Z",
+      "side": 1,
+      "message": "Tested the change using `nm -u out/libfuzzer-msan/libffmpeg.so | grep ff_emu_edge_` and running the affected fuzzer `av1_builder_fuzzer` with and without the change.",
+      "revId": "d009b68bef0fb8ca14c5298d0447da11f3c2c014",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
