@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d0d7d1e1_28649830",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 4667546
+      },
+      "writtenOn": "2026-07-28T17:16:33Z",
+      "side": 1,
+      "message": "It seems to need a google account for Review-Enforcement. Sorry about that!",
+      "revId": "a2dbbc3d50cacb2f02ab6a1b560a5ae2f769f105",
+      "serverId": "3ce6091f-6c88-37e8-8c75-72f92ae8dfba"
+    }
+  ]
+}
